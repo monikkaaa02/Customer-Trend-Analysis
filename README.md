@@ -2,6 +2,7 @@
 This project demonstrates an end-to-end Data Analytics workflow using Python, SQL, and Power BI. It includes data cleaning, EDA, SQL analysis, dashboard creation, reporting, and presentation building.
 
 #Project Overview
+
 ✅ Data Preparation,Modeling & Exploratory Data Analysis (Python): Clean and transform the raw dataset for analysis.
 
 ✅ Data Analysis (SQL): Simulate business transactions, and run queries to extract insights on customer segments, loyalty, and purchase drivers.
